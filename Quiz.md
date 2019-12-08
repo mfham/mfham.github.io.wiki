@@ -1,5 +1,5 @@
 <details>
-<summary>
+<summary>Q1, Q2, Q3
 
 ```ruby
 class Foo < BasicObject                                                                                                                      
