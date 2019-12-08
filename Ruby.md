@@ -1,1 +1,1 @@
-あ
+## BasicObject
