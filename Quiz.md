@@ -1,10 +1,10 @@
 <details>
 <summary>
-<div>
+quiz
+</summary>
+
 ```ruby
 def foo
 end
 ```
-</div>
-</summary>
 </details>
