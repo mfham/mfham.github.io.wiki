@@ -1,5 +1,10 @@
 <details>
 <summary>
-a
+<div>
+```ruby
+def foo
+end
+```
+</div>
 </summary>
 </details>
