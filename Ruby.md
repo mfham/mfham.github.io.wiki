@@ -11,5 +11,6 @@ https://ruby-doc.org/core-2.6.5/BasicObject.html
 * obj != other → true or false
   * obj == other を評価した後に結果を論理否定して返す
     * サブクラスで BasicObject#== を再定義しても != とは自動的に整合性がとれる🌟
+      * ただし、 BasicObject#!= 自身や BasicObject#! を再定義した際には、ユーザーの責任で整合性を保つ必要あり。
 
 ### privateメソッド
