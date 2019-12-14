@@ -8,5 +8,8 @@ https://ruby-doc.org/core-2.6.5/BasicObject.html
 ### インスタンスメソッド
 
 * !obj -> true or false
+* obj != other → true or false
+** obj == other を評価した後に結果を論理否定して返す
+*** サブクラスで BasicObject#== を再定義しても != とは自動的に整合性がとれる🌟
 
 ### privateメソッド
