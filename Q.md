@@ -21,10 +21,14 @@ puts 1.0.__id__              == 1.0.__id__              # Q14
 
 ```ruby
 # Q5: undefined method `object_id'
-# Q6: 
-# Q6: 
-# Q6: 
-# Q6: 
-v
+# Q6: false
+# Q7: true
+# Q8: false
+# Q9: true
+# Q10: true
+# Q11: true
+# Q12: true
+# Q13: true
+# Q14: true
 ```
 </details>
