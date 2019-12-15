@@ -7,7 +7,7 @@ https://ruby-doc.org/core-2.6.5/BasicObject.html
 
 ### インスタンスメソッド
 
-* !obj -> true or false
+* !obj → true or false
 * obj != other → true or false
   * obj == other を評価した後に結果を論理否定して返す
     * サブクラスで BasicObject#== を再定義しても != とは自動的に整合性がとれる🌟
@@ -15,7 +15,9 @@ https://ruby-doc.org/core-2.6.5/BasicObject.html
 * obj == other → true or false
   * このメソッドは各クラスの性質に合わせて、サブクラスで再定義するべき。
   * デフォルトでは Object#equal? と同じオブジェクトの同一性になっている🌟
-
-
+* __id__ → integer
+  * どのような整数が割り当てられるかは不定
+  * Object#object_id と同じ。
+    * #object_id は BasicObject にはない🌟
 
 ### privateメソッド
