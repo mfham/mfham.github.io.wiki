@@ -23,5 +23,8 @@ puts 1.0.__id__              == 1.0.__id__              # Q14
 # Q5: undefined method `object_id'
 # Q6: 
 # Q6: 
+# Q6: 
+# Q6: 
+v
 ```
 </details>
