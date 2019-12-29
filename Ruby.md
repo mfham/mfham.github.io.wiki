@@ -19,8 +19,9 @@ https://ruby-doc.org/core-2.6.5/BasicObject.html
   * どのような整数が割り当てられるかは不定
   * Object#object_id と同じ。
     * #object_id は BasicObject にはない🌟
-* __send__(name, *args)
-* 
+* \_\_send\_\_(name, *args)
+* \_\_send\_\_(name, *args) {}
+* equal?(other) → true or false
 
 
 
